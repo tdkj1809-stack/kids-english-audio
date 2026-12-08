@@ -1,6 +1,97 @@
 {
   "lessons": [
     {
+      "date": "2026-12-08",
+      "theme": "Mother Bird",
+      "duration_seconds": 352,
+      "file": "audio/2026-12-08-mother-bird.mp3",
+      "voice": "美式男声",
+      "content": {
+        "words": [
+          "mother bird",
+          "baby bird",
+          "hungry",
+          "worm",
+          "fly",
+          "nest"
+        ],
+        "words_zh": [
+          "鸟妈妈",
+          "鸟宝宝",
+          "饥饿的",
+          "虫子",
+          "飞",
+          "鸟巢"
+        ],
+        "sentences": [
+          "The baby bird is hungry.",
+          "Mother Bird is looking for a worm.",
+          "She can fly.",
+          "The baby bird is in the nest.",
+          "Here comes Mother Bird.",
+          "The baby bird is happy."
+        ],
+        "sentences_zh": [
+          "鸟宝宝饿了。",
+          "鸟妈妈正在寻找虫子。",
+          "她会飞。",
+          "鸟宝宝在鸟巢里。",
+          "鸟妈妈飞回来了。",
+          "鸟宝宝很开心。"
+        ],
+        "dialogue": [
+          "Are you hungry, little bird?",
+          "Yes, I am very hungry.",
+          "Where is Mother Bird?",
+          "She is looking for food.",
+          "Look! Here she comes.",
+          "She has a little worm.",
+          "Yum, yum!",
+          "The baby bird is happy now."
+        ],
+        "dialogue_zh": [
+          "你饿了吗，小鸟？",
+          "是的，我很饿。",
+          "鸟妈妈在哪里？",
+          "她正在寻找食物。",
+          "看！她回来了。",
+          "她带着一条小虫子。",
+          "真好吃！",
+          "鸟宝宝现在很开心。"
+        ],
+        "story": "A baby bird is in a small nest. The morning is warm, but the baby bird is hungry. It opens its mouth and calls for its mother. Mother Bird flies over a tree and a green field. She looks for food. At last, she sees a little worm. She takes it back to the nest. The baby bird eats the worm and sings a happy song.",
+        "story_zh": "一只鸟宝宝待在小小的鸟巢里。早晨很温暖，但是鸟宝宝饿了。它张开嘴呼唤妈妈。鸟妈妈飞过一棵树和一片绿色的田野。她四处寻找食物。最后，她看到一条小虫子。她把虫子带回鸟巢。鸟宝宝吃了虫子，唱起快乐的歌。",
+        "questions": [
+          [
+            "Where is the baby bird?",
+            "It is in the nest."
+          ],
+          [
+            "What is Mother Bird looking for?",
+            "She is looking for a worm."
+          ],
+          [
+            "Is the baby bird happy at the end?",
+            "Yes, it is."
+          ]
+        ],
+        "questions_zh": [
+          [
+            "鸟宝宝在哪里？",
+            "它在鸟巢里。"
+          ],
+          [
+            "鸟妈妈在找什么？",
+            "她在找虫子。"
+          ],
+          [
+            "最后鸟宝宝开心吗？",
+            "是的，它很开心。"
+          ]
+        ]
+      }
+    },
+    {
       "date": "2026-12-07",
       "theme": "Where Is My Toy",
       "duration_seconds": 331,
@@ -542,97 +633,6 @@
           [
             "最后鸟宝宝开心吗？",
             "是的，它很开心。"
-          ]
-        ]
-      }
-    },
-    {
-      "date": "2026-11-30",
-      "theme": "Where Is My Toy",
-      "duration_seconds": 337,
-      "file": "audio/2026-11-30-where-is-my-toy.mp3",
-      "voice": "美式男声",
-      "content": {
-        "words": [
-          "toy",
-          "boat",
-          "helicopter",
-          "box",
-          "table",
-          "under"
-        ],
-        "words_zh": [
-          "玩具",
-          "小船",
-          "直升机",
-          "盒子",
-          "桌子",
-          "在……下面"
-        ],
-        "sentences": [
-          "Where is my toy?",
-          "It is in the box.",
-          "Where is the boat?",
-          "It is on the table.",
-          "Where is the helicopter?",
-          "It is under the chair."
-        ],
-        "sentences_zh": [
-          "我的玩具在哪里？",
-          "它在盒子里。",
-          "小船在哪里？",
-          "它在桌子上。",
-          "直升机在哪里？",
-          "它在椅子下面。"
-        ],
-        "dialogue": [
-          "Mum, where is my toy boat?",
-          "Is it in the toy box?",
-          "No, it is not.",
-          "Is it under the table?",
-          "Yes! Here it is.",
-          "Thank you, Mum.",
-          "You are welcome.",
-          "Now I can play!"
-        ],
-        "dialogue_zh": [
-          "妈妈，我的玩具船在哪里？",
-          "它在玩具箱里吗？",
-          "不，不在。",
-          "它在桌子下面吗？",
-          "是的！在这里。",
-          "谢谢妈妈。",
-          "不客气。",
-          "现在我可以玩了！"
-        ],
-        "story": "Tom wants to play with his red toy boat, but he cannot find it. He looks in the toy box. The boat is not there. He looks on the table. The boat is not there. Then his little cat runs under the table. Tom looks under the table too. There is his red boat, next to the cat. Tom is happy.",
-        "story_zh": "汤姆想玩他的红色玩具船，可是找不到。他查看了玩具箱，小船不在那里。他又看了桌面，小船也不在那里。这时，他的小猫跑到桌子下面。汤姆也向桌子下面看去。红色小船就在猫咪旁边。汤姆很开心。",
-        "questions": [
-          [
-            "What color is Tom's boat?",
-            "It is red."
-          ],
-          [
-            "Is the boat in the toy box?",
-            "No, it is not."
-          ],
-          [
-            "Where is the boat?",
-            "It is under the table."
-          ]
-        ],
-        "questions_zh": [
-          [
-            "汤姆的小船是什么颜色？",
-            "是红色的。"
-          ],
-          [
-            "小船在玩具箱里吗？",
-            "不，不在。"
-          ],
-          [
-            "小船在哪里？",
-            "在桌子下面。"
           ]
         ]
       }
